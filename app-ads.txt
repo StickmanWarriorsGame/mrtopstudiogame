@@ -1,0 +1,3 @@
+google.com, pub-xxxxxxxxxxxxxxxx, DIRECT, f08c47fec0942fa0
+inmobi.com, xxxxxxxxx, DIRECT, 83e75a7ae333ca9d
+applovin.com, xxxxxxx, DIRECT
